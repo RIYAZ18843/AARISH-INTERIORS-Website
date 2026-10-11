@@ -3,13 +3,14 @@ import Container from './Common/Container';
 import SectionTitle from './Common/SectionTitle';
 import { motion } from 'framer-motion';
 import { Phone, Award, Clock, Users } from 'lucide-react';
+import ceoImage from '../assets/aarish_ceo.jpeg';
 
 const ceoData = {
   name: "Azhar",
   role: "CEO & Founder",
   description: "Design your home today. Expert in Home Decor, Residential & Commercial interiors, and 2D & 3D Modeling.",
   contact: "+91 9010952596",
-  image: "/ceo-photo.png" // Updated to .png based on the uploaded file
+  image: ceoImage
 };
 
 const TeamSection = () => {
