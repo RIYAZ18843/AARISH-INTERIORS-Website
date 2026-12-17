@@ -1,11 +1,13 @@
-import React, { useState, useEffect } from 'react';
+'use client';
+
+import React from 'react';
 import { siteData } from '../data/siteData';
-import { FaWhatsapp } from 'react-icons/fa';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
+import Link from 'next/link';
 
 import Container from './Common/Container';
 
-import heroVideo from '../assets/Aarish_Interiors_sign_in_living_202608161741.mp4';
+const heroVideo = '/videos/hero-living.mp4';
 
 const HeroSection = () => {
 
@@ -77,12 +79,12 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
           >
-            <a href="/contact" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-medium hover:bg-primary/90 transition-colors rounded-none shadow-lg">
+            <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-medium hover:bg-primary/90 transition-colors rounded-none shadow-lg">
               Book a Consultation
-            </a>
-            <a href="/portfolio" className="inline-flex items-center justify-center px-8 py-4 bg-transparent text-primary border border-primary md:text-white md:border-white hover:bg-primary hover:text-white md:hover:bg-white md:hover:text-darkGreen transition-colors rounded-none">
+            </Link>
+            <Link href="/portfolio" className="inline-flex items-center justify-center px-8 py-4 bg-transparent text-primary border border-primary md:text-white md:border-white hover:bg-primary hover:text-white md:hover:bg-white md:hover:text-darkGreen transition-colors rounded-none">
               View Our Work
-            </a>
+            </Link>
           </motion.div>
         </div>
       </Container>

@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Container from './Common/Container';
 import SectionTitle from './Common/SectionTitle';
@@ -34,7 +36,7 @@ const TeamSection = () => {
             <div className="relative overflow-hidden rounded-3xl aspect-[3/4] shadow-2xl">
               <div className="absolute inset-0 bg-gray-200 animate-pulse -z-10"></div>
               <img 
-                src={ceoData.image} 
+                src={ceoData.image?.src || ceoData.image} 
                 alt={ceoData.name} 
                 className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 onError={(e) => {

@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import Container from './Common/Container';
 import { motion, AnimatePresence } from 'framer-motion';

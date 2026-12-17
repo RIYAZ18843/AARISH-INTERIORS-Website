@@ -1,6 +1,9 @@
+'use client';
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import Link from 'next/link';
 import handshakeBg from '../assets/handshake-bg.png';
 
 const FinalCTA = () => {
@@ -9,7 +12,7 @@ const FinalCTA = () => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img 
-          src={handshakeBg} 
+          src={handshakeBg?.src || handshakeBg} 
           alt="Partnership Handshake" 
           className="w-full h-full object-cover"
         />
@@ -32,9 +35,9 @@ const FinalCTA = () => {
         </p>
 
         <div className="flex items-center justify-center">
-          <a href="/contact" className="inline-flex items-center justify-center px-10 py-4 bg-primary hover:bg-primary/90 text-white font-medium rounded-full shadow-lg hover:-translate-y-1 transition-all duration-300 text-lg">
+          <Link href="/contact" className="inline-flex items-center justify-center px-10 py-4 bg-primary hover:bg-primary/90 text-white font-medium rounded-full shadow-lg hover:-translate-y-1 transition-all duration-300 text-lg">
             Start Your Project <ArrowRight size={20} className="ml-2" />
-          </a>
+          </Link>
         </div>
       </motion.div>
     </section>

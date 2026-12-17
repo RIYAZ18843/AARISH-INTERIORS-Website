@@ -1,9 +1,7 @@
-import React from 'react';
 import Preloader from '../components/Preloader';
 import HeroSection from '../components/HeroSection';
 import IntroSection from '../components/IntroSection';
 import ServicesSection from '../components/ServicesSection';
-import TestimonialsSection from '../components/TestimonialsSection';
 import ClientLogos from '../components/ClientLogos';
 import StatsBanner from '../components/StatsBanner';
 import WhyChooseUs from '../components/WhyChooseUs';
@@ -15,14 +13,22 @@ import SolutionsGrid from '../components/SolutionsGrid';
 import EstimateSection from '../components/EstimateSection';
 import FinalCTA from '../components/FinalCTA';
 
-const Home = () => {
+export const metadata = {
+  title: 'Aarish Interiors | Luxury Interior Designers in Hyderabad',
+  description:
+    'Aarish Interiors is a premier luxury interior design firm in Hyderabad specializing in residential, commercial, modular kitchens, and turnkey interior transformations.',
+  alternates: {
+    canonical: '/',
+  },
+};
+
+export default function HomePage() {
   return (
     <>
       <Preloader />
       <HeroSection />
       <IntroSection />
       <ServicesSection />
-      {/* <TestimonialsSection /> */}
       <ClientLogos />
       <StatsBanner />
       <WhyChooseUs />
@@ -35,6 +41,4 @@ const Home = () => {
       <FinalCTA />
     </>
   );
-};
-
-export default Home;
+}

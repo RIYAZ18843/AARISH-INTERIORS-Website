@@ -1,6 +1,8 @@
+'use client';
+
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Award, CheckCircle2, PhoneCall } from 'lucide-react';
 import Container from './Common/Container';
 import Button from './Common/Button';
@@ -30,7 +32,7 @@ const AboutAarish = () => {
               
               <div className="relative rounded-2xl overflow-hidden aspect-[3/4] border border-white/10 shadow-2xl bg-neutral-900">
                 <img 
-                  src={aarishCeo} 
+                  src={aarishCeo?.src || aarishCeo} 
                   alt="Azhar - CEO & Founder, Aarish Interiors" 
                   className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
@@ -109,7 +111,7 @@ const AboutAarish = () => {
 
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-4">
-              <Link to="/about">
+              <Link href="/about">
                 <Button variant="primary" className="px-8 py-3.5 text-base tracking-wide shadow-lg shadow-primary/20">
                   Read Our Story
                 </Button>

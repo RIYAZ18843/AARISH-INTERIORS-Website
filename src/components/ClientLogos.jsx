@@ -13,7 +13,7 @@ const LogoItem = ({ client }) => {
   return (
     <div className="flex items-center justify-center px-10 py-6 mx-4 border border-gray-200 rounded-lg shadow-sm bg-white min-w-[220px] h-[120px] group cursor-pointer transition-colors hover:border-primary/30">
       <img 
-        src={client.logo} 
+        src={client.logo?.src || client.logo} 
         alt={client.name} 
         className="max-h-16 max-w-[160px] object-contain transition-transform duration-500 group-hover:scale-105"
       />

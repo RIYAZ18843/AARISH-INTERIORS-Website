@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import { siteData } from '../data/siteData';
 import Container from './Common/Container';

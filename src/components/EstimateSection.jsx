@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useRef, useState } from 'react';
 import Container from './Common/Container';
 import Button from './Common/Button';

@@ -1,10 +1,12 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { siteData } from '../data/siteData';
 import Button from './Common/Button';
 import Container from './Common/Container';
 import { Menu, X } from 'lucide-react';
 import Logo from './Common/Logo';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -23,7 +25,7 @@ const Navbar = () => {
       <Container>
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
+          <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
             <Logo className="h-10 w-10 md:h-12 md:w-12" light={false} />
             <span className="font-serif tracking-wide text-2xl md:text-3xl text-heading font-medium">Aarish Interiors</span>
           </Link>
@@ -33,7 +35,7 @@ const Navbar = () => {
             {siteData.navLinks.map((link, index) => (
               <Link 
                 key={index} 
-                to={link.href}
+                href={link.href}
                 className="font-medium transition-colors hover:text-primary text-text hover:scale-105 transform whitespace-nowrap"
               >
                 {link.label}
@@ -43,7 +45,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden xl:block">
-            <Link to="/get-estimate">
+            <Link href="/get-estimate">
               <Button variant="primary" className="whitespace-nowrap">
                 Get Estimate
               </Button>
@@ -69,14 +71,14 @@ const Navbar = () => {
             {siteData.navLinks.map((link, index) => (
               <Link 
                 key={index} 
-                to={link.href}
+                href={link.href}
                 className="font-medium text-text hover:text-primary py-2 border-b border-gray-100"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
               </Link>
             ))}
-            <Link to="/get-estimate" onClick={() => setIsMobileMenuOpen(false)}>
+            <Link href="/get-estimate" onClick={() => setIsMobileMenuOpen(false)}>
               <Button variant="primary" className="w-full mt-4">
                 Get Estimate
               </Button>
