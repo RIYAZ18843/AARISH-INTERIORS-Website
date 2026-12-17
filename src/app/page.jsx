@@ -11,6 +11,7 @@ import ExperienceCenter from '../components/ExperienceCenter';
 import InteriorServices from '../components/InteriorServices';
 import SolutionsGrid from '../components/SolutionsGrid';
 import EstimateSection from '../components/EstimateSection';
+import FAQSection from '../components/FAQSection';
 import FinalCTA from '../components/FinalCTA';
 
 export const metadata = {
@@ -38,6 +39,7 @@ export default function HomePage() {
       <InteriorServices />
       <SolutionsGrid />
       <EstimateSection />
+      <FAQSection />
       <FinalCTA />
     </>
   );

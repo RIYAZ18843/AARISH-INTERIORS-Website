@@ -75,6 +75,7 @@ const jsonLd = {
     addressCountry: 'IN',
   },
   areaServed: ['Hyderabad', 'Vijayawada', 'Bangalore', 'Mumbai', 'Warangal'],
+  sameAs: ['https://www.instagram.com/aarish_interiors?igsh=MW5pNzhibGV0Y3lw'],
   image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1200&auto=format&fit=crop',
   description:
     'Premium luxury interior design firm specializing in residential, commercial, modular kitchen, and turnkey interior transformations.',
