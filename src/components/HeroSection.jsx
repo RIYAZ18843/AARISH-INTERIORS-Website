@@ -31,7 +31,7 @@ const HeroSection = () => {
       {/* Hero Content Overlay */}
       <Container className="relative z-10 w-full flex-grow flex flex-col justify-center md:justify-end pt-10 md:pt-0 md:pb-12">
         <div className="max-w-3xl text-center md:text-left mx-auto md:mx-0">
-          <motion.div
+          <motion.h1
             initial="hidden"
             animate="visible"
             variants={{
@@ -62,7 +62,7 @@ const HeroSection = () => {
                 ))}
               </span>
             ))}
-          </motion.div>
+          </motion.h1>
           
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
