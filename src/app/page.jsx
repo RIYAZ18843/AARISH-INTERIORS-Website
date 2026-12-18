@@ -68,12 +68,48 @@ const localBusinessJsonLd = {
   },
 };
 
+const organizationJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Aarish Interiors',
+  url: 'https://www.aarishinteriors.in/',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+91-9010952596',
+    contactType: 'customer service',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Attapur, Upperpally, Pillar No. 190',
+    addressLocality: 'Hyderabad',
+    addressRegion: 'Telangana',
+    postalCode: '500048',
+    addressCountry: 'IN',
+  },
+};
+
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Aarish Interiors',
+  url: 'https://www.aarishinteriors.in/',
+  inLanguage: 'en-IN',
+};
+
 export default function HomePage() {
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
       <Preloader />
       <HeroSection />
