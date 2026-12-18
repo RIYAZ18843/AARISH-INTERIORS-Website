@@ -15,6 +15,8 @@ const StatsBanner = () => {
         <img 
           src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" 
           alt="Luxury Interior Background" 
+          width={2000}
+          height={1333}
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-black/20"></div>

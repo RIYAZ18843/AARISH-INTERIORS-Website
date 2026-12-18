@@ -70,6 +70,8 @@ const ExperienceCenter = () => {
                   transition={{ duration: 1 }}
                   src={images2[index2]} 
                   alt="Experience Center" 
+                  width={600}
+                  height={450}
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                 />
               </AnimatePresence>

@@ -14,6 +14,8 @@ const FinalCTA = () => {
         <img 
           src={handshakeBg?.src || handshakeBg} 
           alt="Partnership Handshake" 
+          width={1920}
+          height={1080}
           className="w-full h-full object-cover"
         />
       </div>

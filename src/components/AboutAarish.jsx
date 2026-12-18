@@ -34,6 +34,8 @@ const AboutAarish = () => {
                 <img 
                   src={aarishCeo?.src || aarishCeo} 
                   alt="Azhar - CEO & Founder, Aarish Interiors" 
+                  width={800}
+                  height={1000}
                   className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
                 />

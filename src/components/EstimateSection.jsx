@@ -57,7 +57,7 @@ const EstimateSection = () => {
               Provide us with a few details about your space and requirements, and our experts will get back to you with a tailored estimate.
             </p>
             <div className="hidden lg:block w-full h-72 bg-gray-200 rounded-3xl mt-12 overflow-hidden shadow-2xl relative">
-                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800&auto=format&fit=crop" alt="Estimate Design" className="w-full h-full object-cover" />
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800&auto=format&fit=crop" alt="Estimate Design" width={800} height={600} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
             </div>
           </motion.div>

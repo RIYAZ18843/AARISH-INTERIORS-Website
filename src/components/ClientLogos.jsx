@@ -15,6 +15,8 @@ const LogoItem = ({ client }) => {
       <img 
         src={client.logo?.src || client.logo} 
         alt={client.name} 
+        width={160}
+        height={64}
         className="max-h-16 max-w-[160px] object-contain transition-transform duration-500 group-hover:scale-105"
       />
     </div>

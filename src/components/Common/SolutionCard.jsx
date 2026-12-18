@@ -7,6 +7,8 @@ const SolutionCard = ({ icon: Icon, label, image }) => {
         <img 
           src={image} 
           alt={label} 
+          width={400}
+          height={400}
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" 
           loading="lazy"
           decoding="async"
