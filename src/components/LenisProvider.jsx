@@ -17,6 +17,8 @@ export default function LenisProvider({ children }) {
       infinite: false,
     });
 
+    window.__lenis = lenis;
+
     function raf(time) {
       lenis.raf(time);
       requestAnimationFrame(raf);
@@ -25,6 +27,7 @@ export default function LenisProvider({ children }) {
     requestAnimationFrame(raf);
 
     return () => {
+      if (window.__lenis === lenis) delete window.__lenis;
       lenis.destroy();
     };
   }, []);

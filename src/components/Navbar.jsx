@@ -7,10 +7,24 @@ import Container from './Common/Container';
 import { Menu, X } from 'lucide-react';
 import Logo from './Common/Logo';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+
+  const handleHomeOrLogoClick = (e) => {
+    setIsMobileMenuOpen(false);
+    if (pathname === '/') {
+      e.preventDefault();
+      if (window.__lenis) {
+        window.__lenis.scrollTo(0);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,7 +39,7 @@ const Navbar = () => {
       <Container>
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
+          <Link href="/" onClick={handleHomeOrLogoClick} className="flex items-center gap-3 hover:opacity-90 transition-opacity">
             <Logo className="h-10 w-10 md:h-12 md:w-12" light={false} />
             <span className="font-serif tracking-wide text-2xl md:text-3xl text-heading font-medium">Aarish Interiors</span>
           </Link>
@@ -36,6 +50,7 @@ const Navbar = () => {
               <Link 
                 key={index} 
                 href={link.href}
+                onClick={link.href === '/' ? handleHomeOrLogoClick : undefined}
                 className="font-medium transition-colors hover:text-primary text-text hover:scale-105 transform whitespace-nowrap"
               >
                 {link.label}
@@ -73,7 +88,13 @@ const Navbar = () => {
                 key={index} 
                 href={link.href}
                 className="font-medium text-text hover:text-primary py-2 border-b border-gray-100"
-                onClick={() => setIsMobileMenuOpen(false)}
+                onClick={(e) => {
+                  if (link.href === '/') {
+                    handleHomeOrLogoClick(e);
+                  } else {
+                    setIsMobileMenuOpen(false);
+                  }
+                }}
               >
                 {link.label}
               </Link>
